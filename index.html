@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PeakCoach — The triathlon dashboard that runs on autopilot</title>
+  <meta name="description" content="TrainingPeaks data, AI-powered athlete flags, and one place to coach your whole roster. Built for triathlon coaches.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="PeakCoach — The triathlon dashboard that runs on autopilot">
+  <meta property="og:description" content="TrainingPeaks data, AI-powered athlete flags, and one place to coach your whole roster.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Nav -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M4 22L10 12L16 18L24 6" stroke="url(#lg1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="lg1" x1="4" y1="22" x2="24" y2="6">
+                <stop offset="0" stop-color="#3177FF"/>
+                <stop offset="1" stop-color="#6C5CE7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        PeakCoach
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#signin" class="btn btn-ghost">Sign in</a>
+        <a href="#waitlist" class="btn btn-primary">Get early access</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="pulse"></span> Now in private beta
+      </div>
+      <h1 class="hero-title">
+        The triathlon dashboard that<br>
+        <span class="gradient-text">runs on autopilot.</span>
+      </h1>
+      <p class="hero-sub">
+        TrainingPeaks data, AI-powered athlete flags, and one place to coach your whole roster.
+      </p>
+      <div class="hero-cta">
+        <a href="#waitlist" class="btn btn-primary btn-lg">Get early access →</a>
+        <a href="https://trainingpeaks.netlify.app/" class="btn btn-ghost btn-lg" target="_blank">See a live demo</a>
+      </div>
+      <div class="hero-meta">
+        <span>✓ Connects to TrainingPeaks in 30 seconds</span>
+        <span>✓ Daily auto-refresh</span>
+        <span>✓ Built for coaches with 10+ athletes</span>
+      </div>
+
+      <div class="hero-screenshot">
+        <div class="screenshot-frame">
+          <div class="screenshot-topbar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-amber"></span>
+            <span class="dot dot-green"></span>
+            <span class="screenshot-url">peakcoach.app / coach / triage</span>
+          </div>
+          <div class="screenshot-body">
+            <div class="ss-nav">
+              <span class="ss-tab ss-tab-active">Triage</span>
+              <span class="ss-tab">Week View</span>
+              <span class="ss-tab">Athlete Detail</span>
+            </div>
+            <div class="ss-cards">
+              <div class="ss-card ss-card-red">
+                <div class="ss-card-label">🔴 Needs Check-In</div>
+                <div class="ss-card-value">15</div>
+              </div>
+              <div class="ss-card ss-card-amber">
+                <div class="ss-card-label">🟠 Watch</div>
+                <div class="ss-card-value">4</div>
+              </div>
+              <div class="ss-card ss-card-green">
+                <div class="ss-card-label">🟢 On Track</div>
+                <div class="ss-card-value">21</div>
+              </div>
+              <div class="ss-card">
+                <div class="ss-card-label">Avg Compliance</div>
+                <div class="ss-card-value">83%</div>
+              </div>
+            </div>
+            <div class="ss-table">
+              <div class="ss-row">
+                <span class="ss-avatar">CD</span>
+                <span class="ss-name">Casey Davis</span>
+                <span class="ss-pill ss-pill-red">Needs Check-In</span>
+                <span class="ss-flag">❌ 3 missed sessions</span>
+              </div>
+              <div class="ss-row">
+                <span class="ss-avatar">RO</span>
+                <span class="ss-name">Remy O'Connor</span>
+                <span class="ss-pill ss-pill-red">Needs Check-In</span>
+                <span class="ss-flag">⚠️ TSB -28</span>
+              </div>
+              <div class="ss-row">
+                <span class="ss-avatar">LS</span>
+                <span class="ss-name">Luca Shea</span>
+                <span class="ss-pill ss-pill-amber">Watch</span>
+                <span class="ss-flag">🏁 IM Cork in 14d</span>
+              </div>
+              <div class="ss-row">
+                <span class="ss-avatar">BH</span>
+                <span class="ss-name">Blake Hall</span>
+                <span class="ss-pill ss-pill-green">On Track</span>
+                <span class="ss-flag">—</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social proof -->
+  <section class="social-proof">
+    <p class="social-proof-label">Works with the tools coaches already use</p>
+    <div class="social-proof-logos">
+      <span class="logo-chip">TrainingPeaks</span>
+      <span class="logo-chip">Strava</span>
+      <span class="logo-chip">Garmin</span>
+      <span class="logo-chip">Whoop</span>
+      <span class="logo-chip">COROS</span>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">Features</span>
+        <h2 class="section-title">Everything you need to coach at scale</h2>
+        <p class="section-lead">Built for triathlon coaches managing 10 to 100+ athletes across TrainingPeaks. No more 40 browser tabs.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Daily triage</h3>
+          <p>A flagged-first roster that tells you exactly who needs a check-in today. Missed sessions, fatigue risk, training gaps, mood signals, and race readiness — all scored overnight.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📅</div>
+          <h3>Week View heatmap</h3>
+          <p>40 athletes × 7 days on one screen. Sport icons, TSS per cell, completion status at a glance. Step back week-by-week for retrospective review.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📈</div>
+          <h3>Planned vs actual TSS</h3>
+          <p>Finally see who's actually doing the plan you wrote. Per-session deltas, weekly rollups, biggest gap callouts — all without opening TrainingPeaks.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🗨️</div>
+          <h3>Session comments feed</h3>
+          <p>Athlete comments across your whole roster, newest first. Mood keywords like "tired" or "sore" auto-flag athletes who need a call. Never miss a signal.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏁</div>
+          <h3>Race readiness tracking</h3>
+          <p>See upcoming races grouped by urgency. CTL-vs-target progress bars flag athletes who are behind pace 4 weeks out — while there's still time to fix it.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Auto-refresh, no clicks</h3>
+          <p>Your dashboard rebuilds itself every morning at 7am from your TrainingPeaks data. Open it, scan, act. That's it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section section-alt">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">How it works</span>
+        <h2 class="section-title">Three steps to your coaching cockpit</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Connect TrainingPeaks</h3>
+          <p>One-click OAuth to your coach account. PeakCoach reads your roster, workouts, fitness metrics, and comments — nothing more.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Wake up to the full picture</h3>
+          <p>Every morning at 7am, PeakCoach rebuilds your dashboard from overnight data. Flags, comments, and race readiness — ready when you are.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Coach smarter, not harder</h3>
+          <p>Spend 5 minutes in Triage instead of 50 minutes clicking through TrainingPeaks. Write better plans with more context, faster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TrainingPeaks integration -->
+  <section class="integration">
+    <div class="integration-inner">
+      <div class="integration-text">
+        <span class="section-eyebrow">Built on TrainingPeaks</span>
+        <h2 class="section-title">Your data stays where it lives.</h2>
+        <p class="section-lead">PeakCoach doesn't replace TrainingPeaks — it gives your coaching the view it was always missing. Your athletes keep logging to TP, your plans stay in TP, and your data never leaves the TP ecosystem.</p>
+        <ul class="integration-points">
+          <li>✓ Read-only access — PeakCoach never edits your plans</li>
+          <li>✓ No duplicate data entry, ever</li>
+          <li>✓ Encrypted connection, revocable from your TP settings anytime</li>
+          <li>✓ Your athletes don't need to sign up — they already have TP</li>
+        </ul>
+      </div>
+      <div class="integration-visual">
+        <div class="integration-diagram">
+          <div class="diagram-node diagram-node-tp">
+            <strong>TrainingPeaks</strong>
+            <span>Athletes log workouts</span>
+          </div>
+          <div class="diagram-arrow">→</div>
+          <div class="diagram-node diagram-node-pc">
+            <strong>PeakCoach</strong>
+            <span>Auto-refresh 7am daily</span>
+          </div>
+          <div class="diagram-arrow">→</div>
+          <div class="diagram-node diagram-node-coach">
+            <strong>You</strong>
+            <span>Coach at scale</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">Pricing</span>
+        <h2 class="section-title">Simple pricing. Scale with your roster.</h2>
+        <p class="section-lead">Private beta is free for the first 50 coaches. Public pricing goes live in 2026.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-tier">Starter</div>
+          <div class="price-amount">Free <span>during beta</span></div>
+          <ul class="price-features">
+            <li>✓ Up to 10 athletes</li>
+            <li>✓ All three views (Triage, Week, Detail)</li>
+            <li>✓ Daily auto-refresh</li>
+            <li>✓ TrainingPeaks integration</li>
+            <li>✓ Email support</li>
+          </ul>
+          <a href="#waitlist" class="btn btn-ghost btn-block">Join waitlist</a>
+        </div>
+        <div class="price-card price-card-featured">
+          <div class="price-badge">Most popular</div>
+          <div class="price-tier">Pro</div>
+          <div class="price-amount">$49 <span>/ month</span></div>
+          <ul class="price-features">
+            <li>✓ Unlimited athletes</li>
+            <li>✓ Advanced flag rules</li>
+            <li>✓ Planned-vs-actual reports</li>
+            <li>✓ Custom thresholds</li>
+            <li>✓ Priority support</li>
+            <li>✓ API access (coming)</li>
+          </ul>
+          <a href="#waitlist" class="btn btn-primary btn-block">Join waitlist</a>
+        </div>
+        <div class="price-card">
+          <div class="price-tier">Club</div>
+          <div class="price-amount">Custom</div>
+          <ul class="price-features">
+            <li>✓ Multiple coaches</li>
+            <li>✓ Roster sharing</li>
+            <li>✓ Club-wide analytics</li>
+            <li>✓ White-label option</li>
+            <li>✓ Dedicated success manager</li>
+          </ul>
+          <a href="#waitlist" class="btn btn-ghost btn-block">Talk to us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-alt">
+    <div class="section-inner section-narrow">
+      <div class="section-header">
+        <span class="section-eyebrow">FAQ</span>
+        <h2 class="section-title">Questions coaches ask us</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>Do my athletes need to sign up for PeakCoach?</summary>
+          <p>No. PeakCoach connects to your TrainingPeaks coach account and reads the roster that's already there. Your athletes continue using TrainingPeaks exactly as they do today — they never see PeakCoach unless you invite them.</p>
+        </details>
+        <details class="faq">
+          <summary>What data does PeakCoach access?</summary>
+          <p>Read-only access to: your athlete roster, their workouts (planned and completed), fitness metrics (CTL/ATL/TSB), events, and workout comments. We never write back to TrainingPeaks, and we never share your data with third parties.</p>
+        </details>
+        <details class="faq">
+          <summary>How accurate are the flags?</summary>
+          <p>Flags are rule-based with sensible defaults tuned for triathlon coaching — missed sessions, fatigue risk (TSB thresholds), training gaps, mood-keyword scanning in comments, and race-readiness vs CTL targets. Every threshold is adjustable. We'd rather over-alert than miss a real issue.</p>
+        </details>
+        <details class="faq">
+          <summary>What sports does PeakCoach support?</summary>
+          <p>Triathlon (run, bike, swim) is our focus. Single-sport coaches (running, cycling) work today too — the flags and metrics are sport-agnostic. If it's in TrainingPeaks, PeakCoach can see it.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I cancel anytime?</summary>
+          <p>Yes. Disconnect in one click from PeakCoach or revoke access directly in TrainingPeaks. Your data is deleted from our servers within 30 days of cancellation.</p>
+        </details>
+        <details class="faq">
+          <summary>When's public launch?</summary>
+          <p>Private beta now, public launch planned for late 2026. Join the waitlist to get early access and locked-in beta pricing for life.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist CTA -->
+  <section id="waitlist" class="cta">
+    <div class="cta-inner">
+      <h2>Coach smarter tomorrow morning.</h2>
+      <p>Join the private beta. We're onboarding the first 50 triathlon coaches now.</p>
+      <form class="cta-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent = '✓ You\'re on the list'; this.querySelector('button').disabled = true;">
+        <input type="email" placeholder="coach@yourclub.com" required>
+        <button type="submit" class="btn btn-primary btn-lg">Request early access</button>
+      </form>
+      <p class="cta-fine">No spam. We'll reply within 24 hours.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <span class="logo-mark">
+            <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+              <path d="M4 22L10 12L16 18L24 6" stroke="url(#lg2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="lg2" x1="4" y1="22" x2="24" y2="6">
+                  <stop offset="0" stop-color="#3177FF"/>
+                  <stop offset="1" stop-color="#6C5CE7"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          PeakCoach
+        </a>
+        <p class="footer-tagline">The triathlon dashboard that runs on autopilot.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="https://trainingpeaks.netlify.app/" target="_blank">Live demo</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Contact</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Data processing</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PeakCoach. Not affiliated with TrainingPeaks, Inc.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
